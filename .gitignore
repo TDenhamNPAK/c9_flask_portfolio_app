@@ -58,6 +58,9 @@ local_settings.py
 instance/
 .webassets-cache
 
+# Generated lead pipeline output
+scale_plus_target_pipeline.json
+
 # Scrapy stuff:
 .scrapy
 
